@@ -60,9 +60,15 @@ tr:last-child td {
 }
 
 input{
+    outline: none;;
     padding: 10px 20px;
     border-radius: 7px;
     border: 1px solid #ccc;
+}
+
+input:user-invalid{
+    outline:none;
+    border: 1px solid red;
 }
 .addBtn:hover{
     background-color: rgb(174, 179, 179);
@@ -72,4 +78,8 @@ input{
 .myform{
     margin-top: 10px;
     margin-bottom: 30px;
+}
+
+label{
+    padding-right: 10px;
 }

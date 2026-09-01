@@ -3,17 +3,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Library</title>
 </head>
 <body>
     <h1>Library</h1>
     <div>
-        <div class="myform">
+        <div class="myform" id="myform">
             <form action="" class="myform">
                 <input type="text" placeholder="Book title" name="title" required id="title">
                 <input type="text" placeholder="author" name="author" required id="author">
-                <input type="text" placeholder="number of pages" name="pages" required id="pages">
-                <button class="addBtn" type="submit" form="myform">Add Book</button>
+                <input type="number" placeholder="number of pages" name="pages" required id="pages">
+                <label>
+                <input type="checkbox" id="read">
+                    Read or Unread
+                </label>
+                <button class="addBtn" type="submit" >Add Book</button>
             </form>
             
         </div>
@@ -23,6 +27,8 @@
                 <th>Book Name</th>
                 <th>Author</th>
                 <th>Pages</th>
+                <th>Read Status</th>
+                <th>Remove</th>
             </thead>
             <tbody class="tBody">
 
