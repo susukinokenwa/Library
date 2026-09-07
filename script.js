@@ -1,14 +1,26 @@
 
 const myLibrary = [];
 
-function Book(id, title, author, numPages, isRead){
-    this.title = title;
-    this.author = author;
-    this.pages = numPages;
-    this.id = id;
-    this.read = isRead;
-    this.info = function(){
-        return `${title} by ${author}, ${numPages} pages`;
+// function Book(id, title, author, numPages, isRead){
+//     this.title = title;
+//     this.author = author;
+//     this.pages = numPages;
+//     this.id = id;
+//     this.read = isRead;
+//     this.info = function(){
+//         return `${title} by ${author}, ${numPages} pages`;
+//     }
+// }
+
+//
+class Book{
+    constructor(id, title, author, numPages, isRead){
+        this.id = id;
+        this.title = title;
+        this.author = author;
+        this.pages = numPages;
+        this.read = isRead;
+        
     }
 }
 
